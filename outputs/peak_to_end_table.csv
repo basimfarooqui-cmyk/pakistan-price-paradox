@@ -1,0 +1,33 @@
+item,peak_to_end_12m_avg_pct,group,peak_price,peak_date,end_price,end_date,peak_to_end_pct,months_since_peak,may23_price,may23_to_end_pct,growth_pre_may23_pct_yr,growth_post_may23_pct_yr,verdict,post_trend
+Tomatoes,-16.02,Perishable,264.57,2025-10-01,76.69,2025-12-01,-71.01,2.0,42.26,81.47,,8.87,Fell below peak,Faster/equal rise
+Onions,-48.81,Perishable,221.59,2024-03-01,99.62,2025-12-01,-55.04,21.0,56.33,76.85,,-7.83,Fell below peak,Falling trend
+Bananas (Kela) Local,-0.12,Perishable,245.93,2023-04-01,130.72,2025-12-01,-46.85,32.0,238.46,-45.18,,-0.28,Fell below peak,Falling trend
+Potatoes,-18.84,Perishable,116.85,2024-12-01,64.68,2025-12-01,-44.65,12.0,79.51,-18.65,,-5.07,Fell below peak,Falling trend
+Garlic (Lehsun),-21.52,Perishable,700.12,2025-02-01,423.64,2025-12-01,-39.49,10.0,342.99,23.51,,-2.08,Fell below peak,Falling trend
+Pulse Gram,-11.53,Staple,411.18,2024-10-01,268.04,2025-12-01,-34.81,14.0,250.32,7.08,,12.97,Fell below peak,Faster/equal rise
+Pulse Mash (Washed),-16.7,Staple,581.03,2024-08-01,437.48,2025-12-01,-24.71,16.0,443.43,-1.34,,-5.36,Fell below peak,Falling trend
+Tea Lipton Yellow Label 190 gm Packet,-17.14,Staple,588.93,2023-11-01,447.06,2025-12-01,-24.09,25.0,545.37,-18.03,,-10.29,Fell below peak,Falling trend
+Chicken Farm Broiler (Live),-2.43,Perishable,498.22,2025-03-01,382.03,2025-12-01,-23.32,9.0,435.21,-12.22,,-1.13,Fell below peak,Falling trend
+Wheat Flour Bag,-34.52,Staple,2823.53,2023-08-01,2186.16,2025-12-01,-22.57,28.0,2696.4,-18.92,,-19.07,Fell below peak,Falling trend
+Chilies Powder NATIONAL 200 gm Packet,-16.33,Staple,400.0,2023-09-01,332.21,2025-12-01,-16.95,27.0,215.0,54.52,,-0.52,Fell below peak,Falling trend
+Pulse Masoor (Washed),-10.32,Staple,339.5,2024-01-01,283.53,2025-12-01,-16.49,23.0,284.68,-0.4,,-2.53,Fell below peak,Falling trend
+Eggs Hen (Farm),-1.87,Perishable,416.69,2024-01-01,362.32,2025-12-01,-13.05,23.0,280.08,29.36,,2.73,Fell below peak,Faster/equal rise
+Rice IRRI-6/9 (Sindh/Punjab),-6.07,Staple,172.65,2023-09-01,156.63,2025-12-01,-9.28,27.0,144.56,8.35,,-1.24,Fell below peak,Falling trend
+"Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",-3.82,Staple,3321.53,2023-04-01,3017.25,2025-12-01,-9.16,32.0,3299.89,-8.57,,-1.05,Fell below peak,Falling trend
+Sugar Refined,0.0,Staple,188.12,2025-11-01,170.99,2025-12-01,-9.11,1.0,119.94,42.56,,12.59,Fell below peak,Faster/equal rise
+Rice Basmati Broken (Average Quality),-6.61,Staple,234.25,2023-09-01,214.72,2025-12-01,-8.34,27.0,201.2,6.72,,-2.43,Fell below peak,Falling trend
+Mustard Oil (Average Quality),-0.5,Staple,589.72,2023-03-01,540.76,2025-12-01,-8.3,33.0,568.78,-4.93,,1.71,Fell below peak,Faster/equal rise
+Salt Powdered (NATIONAL/SHAN) 800 gm Packet,-0.54,Staple,72.66,2025-10-01,67.45,2025-12-01,-7.17,2.0,52.64,28.13,,9.16,Fell below peak,Faster/equal rise
+Pulse Moong (Washed),-0.28,Staple,404.05,2025-06-01,381.49,2025-12-01,-5.58,6.0,282.93,34.84,,19.3,Fell below peak,Faster/equal rise
+Gur (Average Quality),0.0,Staple,248.71,2025-10-01,236.25,2025-12-01,-5.01,2.0,171.46,37.79,,7.65,Fell below peak,Faster/equal rise
+Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,0.0,Staple,614.95,2023-03-01,588.96,2025-12-01,-4.23,33.0,602.45,-2.24,,3.37,Near peak (plateau),Faster/equal rise
+Bread plain (Small Size),-4.17,Perishable,116.18,2024-04-01,111.36,2025-12-01,-4.15,20.0,106.08,4.98,,-0.83,Near peak (plateau),Falling trend
+Vegetable Ghee DALDA/HABIB 2.5 kg Tin,0.0,Staple,1554.43,2023-04-01,1523.81,2025-12-01,-1.97,32.0,1547.12,-1.51,,2.79,Near peak (plateau),Faster/equal rise
+Mutton (Average Quality),0.0,Perishable,2104.03,2025-12-01,2104.03,2025-12-01,0.0,0.0,1595.63,31.86,,11.33,At / new high,Faster/equal rise
+Milk fresh (Un-boiled),0.0,Perishable,203.13,2025-12-01,203.13,2025-12-01,0.0,0.0,169.95,19.52,,5.88,At / new high,Faster/equal rise
+Curd (Dahi) Loose,0.0,Other food,238.88,2025-12-01,238.88,2025-12-01,0.0,0.0,195.68,22.08,,6.37,At / new high,Faster/equal rise
+Cooked Daal at Average Hotel,0.0,Other food,167.79,2025-11-01,167.79,2025-12-01,0.0,1.0,126.98,32.14,,11.8,At / new high,Faster/equal rise
+Cooked Beef at Average Hotel,0.0,Perishable,315.49,2025-11-01,315.49,2025-12-01,0.0,1.0,250.72,25.83,,8.97,At / new high,Faster/equal rise
+Beef with Bone (Average Quality),0.0,Perishable,1159.01,2025-12-01,1159.01,2025-12-01,0.0,0.0,752.05,54.11,,19.12,At / new high,Faster/equal rise
+Powdered Milk NIDO 390 gm Polybag,0.0,Staple,1131.95,2025-12-01,1131.95,2025-12-01,0.0,0.0,724.15,56.31,,19.06,At / new high,Faster/equal rise
+Tea Prepared Ordinary,0.0,Staple,62.92,2025-12-01,62.92,2025-12-01,0.0,0.0,49.4,27.37,,7.15,At / new high,Faster/equal rise

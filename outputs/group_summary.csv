@@ -1,0 +1,3 @@
+group,n_items,mean_peak_to_end,median_peak_to_end,median_peak_to_end_12m,share_fell_below_peak,mean_growth_pre,mean_growth_post,median_months_since_peak
+Perishable,12,-24.8,-18.2,-2.1,58.3,,3.3,9.5
+Staple,18,-11.5,-8.7,-2.2,77.8,,3.0,24.0
