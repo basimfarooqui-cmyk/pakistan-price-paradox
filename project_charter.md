@@ -23,7 +23,7 @@ January 2018 to December 2025
 
 ## Team Roles
 - Member 1 Muhammad Basim Farooqui: GitHub, CPI data, disinflation dates, charter and README
-- Member 2 (NAME): SPI data and cleaning
+- Member 2 Muhammad Umer Khan: SPI data and cleaning
 - Member 3 (NAME): Analysis and charts
 - Member 4 (NAME): Report, logs and slides
 
