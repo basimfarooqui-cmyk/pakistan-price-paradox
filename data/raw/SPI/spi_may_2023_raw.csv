@@ -1,0 +1,52 @@
+Item_No,Item,Unit,Current_Month,Previous_Month,Previous_Year,MoM_Percent,YoY_Percent
+1,Wheat Flour Bag,20 Kg,2696.4,2658.97,1239.5,1.41,117.54
+2,Rice Basmati Broken (Average Quality),1 Kg,201.2,193.59,107.67,3.93,86.87
+3,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,144.56,140.27,79.4,3.06,82.07
+4,Bread plain (Small Size),Each,106.08,102.64,65.08,3.35,63.0
+5,Beef with Bone (Average Quality),1 Kg,752.05,732.87,631.87,2.62,19.02
+6,Mutton (Average Quality),1 Kg,1595.63,1541.71,1317.02,3.5,21.15
+7,Chicken Farm Broiler (Live),1 Kg,435.21,390.1,314.07,11.56,38.57
+8,Milk fresh (Un-boiled),1 Ltr,169.95,165.09,120.38,2.94,41.18
+9,Curd (Dahi) Loose,1 Kg,195.68,190.76,138.48,2.58,41.31
+10,Powdered Milk NIDO 390 gm Polybag,Each,724.15,683.19,525.78,6.0,37.73
+11,Eggs Hen (Farm),1 Dozen,280.08,266.27,151.55,5.19,84.81
+12,Mustard Oil (Average Quality),1 Kg,568.78,580.49,467.2,-2.02,21.74
+13,"Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",Each,3299.89,3321.53,2468.25,-0.65,33.69
+14,Vegetable Ghee DALDA/HABIB 2.5 kg Tin,Each,1547.12,1554.43,1231.42,-0.47,25.64
+15,Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch,Each,602.45,604.04,482.4,-0.26,24.89
+16,Bananas (Kela) Local,1 Dozen,238.46,245.93,120.78,-3.04,97.43
+17,Pulse Masoor (Washed),1 Kg,284.68,279.43,242.89,1.88,17.21
+18,Pulse Moong (Washed),1 Kg,282.93,280.94,170.11,0.71,66.32
+19,Pulse Mash (Washed),1 Kg,443.43,428.08,280.5,3.59,58.09
+20,Pulse Gram,1 Kg,250.32,247.06,172.95,1.32,44.74
+21,Potatoes,1 Kg,79.51,67.93,37.51,17.05,111.97
+22,Onions,1 Kg,56.33,82.94,74.67,-32.08,-24.56
+23,Tomatoes,1 Kg,42.26,55.84,74.26,-24.32,-43.09
+24,Sugar Refined,1 Kg,119.94,121.99,85.14,-1.68,40.87
+25,Gur (Average Quality),1 Kg,171.46,156.81,129.88,9.34,32.01
+26,Salt Powdered (NATIONAL/SHAN) 800 gm Packet,Each,52.64,52.4,35.23,0.46,49.42
+27,Chilies Powder NATIONAL 200 gm Packet,Each,215.0,215.0,226.08,0.0,-4.9
+28,Garlic (Lehsun),1 Kg,342.99,372.52,310.86,-7.93,10.34
+29,Tea Lipton Yellow Label 190 gm Packet,Each,545.37,520.6,259.7,4.76,110.0
+30,Cooked Beef at Average Hotel,Per Plate,250.72,241.31,179.62,3.9,39.58
+31,Cooked Daal at Average Hotel,Per Plate,126.98,122.58,89.5,3.59,41.88
+32,Tea Prepared Ordinary,Per Cup,49.4,47.91,34.89,3.11,41.59
+33,Cigarettes Capstan 20'S Packet,Each,221.35,221.64,91.9,-0.13,140.86
+34,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,512.42,508.96,416.01,0.68,23.17
+35,Shirting (Average Quality),1 mtr,350.81,345.33,280.1,1.59,25.24
+36,Lawn Printed Gul Ahmed/Al Karam,1 mtr,525.82,522.98,439.78,0.54,19.56
+37,Georgette (Average Quality),1 mtr,239.34,235.34,191.4,1.7,25.05
+38,Gents Sandal Bata,Pair,1999.0,1499.0,1299.0,33.36,53.89
+39,Gents Sponge Chappal Bata,Pair,599.0,379.0,299.0,58.05,100.33
+40,Ladies Sandal Bata,Pair,799.0,699.0,699.0,14.31,14.31
+41,Electricity Charges upto 50 Units,Per Unit,6.15,6.23,5.43,-1.28,13.26
+42,Gas Charges upto 3.3719 MMBTU                                  ,MMBTU,295.0,295.0,141.57,0.0,108.38
+43,Firewood Whole,40 Kg,1081.83,1087.67,829.55,-0.54,30.41
+44,Energy Saver Philips 14 Watt,Each,291.91,285.29,223.44,2.32,30.64
+45,Sufi Washing Soap 250 gm Cake,Each,124.68,121.44,82.16,2.67,51.75
+46,Match Box,Each,5.35,5.24,3.86,2.1,38.6
+47,Petrol Super,Per Litre,276.84,277.85,150.63,-0.36,83.79
+48,Hi-Speed Diesel,Per Litre,273.5,293.92,144.9,-6.95,88.75
+49,LPG 11.67 kg Cylinder,Each,3277.19,3340.89,2467.69,-1.91,32.8
+50,Telephone Call Charges,Per Minute,1.79,1.79,1.79,0.0,0.0
+51,Toilet Soap LIFEBUOY 115 gm,Each,98.92,91.13,58.26,8.55,69.79
